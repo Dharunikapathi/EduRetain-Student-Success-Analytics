@@ -1,0 +1,43 @@
+# Dependency directories
+node_modules/
+venv/
+.venv/
+env/
+ENV/
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Python build and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+.ipynb_checkpoints/
+
+# Frontend builds
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Database and uploaded files
+*.db
+uploads/
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
